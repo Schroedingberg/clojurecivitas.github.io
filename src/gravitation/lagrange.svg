@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -205 500 410"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Earth–Moon Lagrange points</title>
+  <desc id="desc">Schematic, not to scale. Earth is shown in blue at the left,
+    the Moon in gray at the right, and the five Lagrange points in red.</desc>
+  <rect x="-250" y="-205" width="500" height="410" fill="white"/>
+
+  <!-- The barycentre is about 1.2 percent of the separation from Earth's centre. -->
+  <circle cx="2.2" cy="0" r="177.8" fill="none" stroke="#666"
+          stroke-width="1.5" stroke-dasharray="3 5"/>
+  <line x1="-220" y1="0" x2="225" y2="0" stroke="#777"
+        stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="0" y1="0" x2="90" y2="-155.9" stroke="#999"
+        stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="0" y1="0" x2="90" y2="155.9" stroke="#999"
+        stroke-width="1" stroke-dasharray="5 4"/>
+
+  <circle cx="0" cy="0" r="15" fill="#5577cc"/>
+  <circle cx="180" cy="0" r="7" fill="#999"/>
+  <g fill="#d22">
+    <circle cx="153" cy="0" r="4"/>
+    <circle cx="192" cy="0" r="4"/>
+    <circle cx="-180" cy="0" r="4"/>
+    <circle cx="90" cy="-155.9" r="4"/>
+    <circle cx="90" cy="155.9" r="4"/>
+  </g>
+
+  <g fill="#222" font-family="sans-serif" font-size="16">
+    <text x="-25" y="34">Earth</text>
+    <text x="158" y="34">Moon</text>
+    <text x="-225" y="29">L3</text>
+    <text x="126" y="-12">L1</text>
+    <text x="197" y="-12">L2</text>
+    <text x="98" y="-164">L4</text>
+    <text x="98" y="179">L5</text>
+  </g>
+</svg>
